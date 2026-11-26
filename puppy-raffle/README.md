@@ -21,8 +21,8 @@
 | Severity   | Count |
 | ---------- | ----- |
 | High       | 3     |
-| Medium     | 1     |
-| Low        | 3     |
+| Medium     | 2     |
+| Low        | 2     |
 | Info / Gas | 3     |
 
 ## Findings
@@ -34,9 +34,11 @@
 | [H-03](findings/H-03-totalfees-overflow.md)                                                                           | `uint64` truncation of `totalFees` permanently locks protocol fees         | High     |
 | [M-01](findings/M-01-dos-unbounded-duplicate-check.md)                                                                | Unbounded duplicate check in `enterRaffle` enables a denial of service     | Medium   |
 | [L-01](findings/low-and-informational.md#l-01-getactiveplayerindex-returns-0-for-both-the-first-player-and-not-found) | `getActivePlayerIndex` returns 0 for both the first player and "not found" | Low      |
-| [L-02](findings/low-and-informational.md#l-02-strict-balance-equality-in-withdrawfees-can-be-broken-by-forced-eth)    | Strict balance equality in `withdrawFees` can be broken by forced ETH      | Low      |
+| [L-02](findings/low-and-informational.md#l-02-strict-balance-equality-in-withdrawfees-can-be-broken-by-forced-eth)    | Strict balance equality in `withdrawFees` can be broken by forced ETH      | Medium¹  |
 | [L-03](findings/low-and-informational.md#l-03-centralization-owner-controls-the-fee-address)                          | Centralization: owner controls the fee address                             | Low      |
 | [I-01 / I-02 / G-01](findings/low-and-informational.md)                                                               | Floating pragma, dead code, and gas optimizations                          | Info/Gas |
+
+¹ Submitted as Low; CodeHawks validated it as **Medium** (official M-02). The ID stays `L-02` so existing links keep working.
 
 ## CodeHawks result
 

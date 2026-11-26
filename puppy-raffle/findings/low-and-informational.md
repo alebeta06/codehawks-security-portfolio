@@ -38,6 +38,7 @@ _Not flagged by Slither or Aderyn — found through manual review._
 ## [L-02] Strict balance equality in `withdrawFees` can be broken by forced ETH
 
 **Target:** `withdrawFees()`
+**Severity:** submitted as Low — validated by CodeHawks as **Medium** (official M-02)
 
 ```solidity
 require(address(this).balance == uint256(totalFees), "...");

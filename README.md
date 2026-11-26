@@ -14,7 +14,7 @@ and an honest account of what I missed compared with the official results.
 
 | Protocol                      | Platform                     | Focus                                                                 | Findings        | PoCs |
 | ----------------------------- | ---------------------------- | --------------------------------------------------------------------- | --------------- | ---- |
-| [Puppy Raffle](puppy-raffle/) | CodeHawks First Flight #1    | Reentrancy, weak randomness, integer truncation, DoS                  | 3 H · 1 M · 3 L | ✅   |
+| [Puppy Raffle](puppy-raffle/) | CodeHawks First Flight #1    | Reentrancy, weak randomness, integer truncation, DoS                  | 3 H · 2 M · 2 L | ✅   |
 | [Thunder Loan](thunder-loan/) | CodeHawks AI First Flight #7 | Flash loans, AMM oracle manipulation, UUPS proxies, storage collision | 3 H · 2 M · 3 L | ✅   |
 
 ## Method
